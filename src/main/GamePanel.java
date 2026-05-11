@@ -64,7 +64,7 @@ public class GamePanel extends JPanel implements Runnable{
     @Override
     public void run() {
 
-        double drawInterval = (double) 1000000000 /FPS;   // 0.16666 seconds
+        double drawInterval = (double) 1000000000 /FPS;   // 0.16666 seconds.
         double nextDrawTime = System.nanoTime() + drawInterval;
 
         while (gameThread != null){
